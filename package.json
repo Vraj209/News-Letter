@@ -9,8 +9,8 @@
   "author": "Vraj Panchal",
   "license": "ISC",
   "dependencies": {
-    "body-parser": "^1.20.2",
-    "express": "^4.18.2",
+    "body-parser": "^2.3.0",
+    "express": "^5.2.1",
     "request": "^2.88.2"
   }
 }
